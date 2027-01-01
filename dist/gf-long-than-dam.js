@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-long-than-dam.js 2.5.2
+// DXD-VN-REMOTE gf-long-than-dam.js 2.6.0
 const registerMvuSchema = typeof window.registerMvuSchema === 'function' ? window.registerMvuSchema.bind(window) : undefined;
 
 const W = (() => { try { return window.parent && window.parent !== window && window.parent.document ? window.parent : window; } catch { return window; } })();
@@ -10,7 +10,7 @@ function registerDLExt(type, def) {
 
 // ── Bàn tay vàng Huyết Mạch Nhũ Long Thần Huyết (Kho thưởng 6 phẩm cấp phong phú · Tương tác nhận thưởng & rút thăm thuần túy · Từ ngữ chuẩn mực tự nhiên · Tinh bàn không khung chọn · Danh lục ảnh đại diện hai cột) ──
 const ICON_PATH = 'M12 2.4l2.35 5.35 5.85.75-4.3 4.05 1.1 5.8L12 15.55 6.99 18.35l1.1-5.8-4.3-4.05 5.85-.75L12 2.4zM12 8.5a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2z';
-const STATUSBAR_STORE_KEY = 'dl-statusbar:v1';
+const STATUSBAR_STORE_KEY = 'dxd-statusbar:v1';
 
 const SILENT_BLOODLINE_TONES = [
   {

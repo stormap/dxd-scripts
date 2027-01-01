@@ -1,8 +1,8 @@
 {
-  "version": "2.5.2",
+  "version": "2.6.0",
   "name": "【Mira】Vũ Trụ High School DxD - V2.5",
-  "bookHash": "09c5fc9bf4fc",
-  "coreHash": "1ffa70661258",
+  "bookHash": "0760442bf591",
+  "coreHash": "12e14715b7b0",
   "coreNames": [
     "[initvar] Khởi tạo biến số",
     "[mvu_update] Quy tắc cập nhật biến số",
@@ -23,8 +23,8 @@
     {
       "file": "worldbook-1.json",
       "count": 96,
-      "bytes": 1401850,
-      "h53": "09295de5c68ef8"
+      "bytes": 1401852,
+      "h53": "043d9e4d836d74"
     },
     {
       "file": "worldbook-2.json",
@@ -167,7 +167,7 @@
       "040c17c0bac868"
     ],
     "Hiển thị biến số": [
-      "0db19094e9dde2"
+      "06e8d345b98405"
     ],
     "Kết thúc mục lục cốt truyện": [
       "0d3dd48a0eea9a"

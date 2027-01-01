@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE fem-ctrl.js 2.5.2
+// DXD-VN-REMOTE fem-ctrl.js 2.6.0
 /**
  * @name Bộ điều khiển Nữ Hóa & Thế Giới Thư High School DxD
  * @description Sleek Dark Scrollbar + Compact Data-Driven Rules + Shadow DOM Isolation + Context-Key Guard + Epoch Race-Guard (Hologram V7.5.2)
@@ -69,7 +69,7 @@
     c: { success: '#10b981', pink: '#ec4899' },
   };
   const STORAGE_KEY_CFG = '__DL_GENDERBEND_CFG_V7__';
-  const STORAGE_KEY_RULES = '__DL_GENDERBEND_ACTIVE_RULES_V7__';
+  const STORAGE_KEY_RULES = '__DXD_GENDERBEND_ACTIVE_RULES_V1__';
 
   /* ===== Bảng Dữ Liệu Siêu Gọn (1 dòng / nhân vật -> tự biên dịch đầy đủ rule) ===== */
   const RAW_RULES = [
@@ -476,7 +476,7 @@
   function updateActiveRulesFromEntries(entries) {
     cachedActiveRules = (entries || []).filter(isEntryEnabled).map(findRuleForEntry).filter(r => r && (r.is_genderbend || r.replacements?.length));
     try {
-      hostWin.__DL_GENDERBEND_ACTIVE_RULES__ = cachedActiveRules;
+      hostWin.__DXD_GENDERBEND_ACTIVE_RULES__ = cachedActiveRules;
       hostWin.localStorage?.setItem(STORAGE_KEY_RULES, JSON.stringify(cachedActiveRules));
       hostWin.dispatchEvent(new hostWin.CustomEvent('dl-genderbend-changed', { detail: cachedActiveRules }));
     } catch (_) {}
@@ -485,8 +485,8 @@
   function getActiveRules() {
     if (cachedActiveRules.length) return cachedActiveRules;
     try {
-      if (Array.isArray(hostWin.__DL_GENDERBEND_ACTIVE_RULES__) && hostWin.__DL_GENDERBEND_ACTIVE_RULES__.length) {
-        return (cachedActiveRules = hostWin.__DL_GENDERBEND_ACTIVE_RULES__);
+      if (Array.isArray(hostWin.__DXD_GENDERBEND_ACTIVE_RULES__) && hostWin.__DXD_GENDERBEND_ACTIVE_RULES__.length) {
+        return (cachedActiveRules = hostWin.__DXD_GENDERBEND_ACTIVE_RULES__);
       }
       const raw = hostWin.localStorage?.getItem(STORAGE_KEY_RULES);
       if (raw) return (cachedActiveRules = JSON.parse(raw) || []);
@@ -548,7 +548,7 @@
   }
 
   try {
-    hostWin.__DL_GENDERBEND_APPLY__ = applyGenderbendToText;
+    hostWin.__DXD_GENDERBEND_APPLY__ = applyGenderbendToText;
     hostWin.__DL_GENDERBEND_DIRECTIVE__ = buildGenderbendSystemDirective;
   } catch (_) {}
 

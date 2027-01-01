@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE story-window.js 2.5.2
+// DXD-VN-REMOTE story-window.js 2.6.0
 ;(function(){try{var D=(window.parent&&window.parent!==window&&window.parent.document)||document;if(!D.getElementById('dl-font-opensans')){var l=D.createElement('link');l.id='dl-font-opensans';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap&subset=vietnamese';D.head.append(l);}}catch(e){}})();
 /* Biến số DxD · Quy tắc dùng chung (hàm thuần túy, không đụng z, không đụng máy chủ)
  * Khi build giữ nguyên ghép vào script ZOD; khi test dùng vm tải vào.
@@ -1941,7 +1941,7 @@ function personPlan(entries, part) {
   // Đọc thêm trực tiếp từ Bộ điều khiển Nữ Hóa (nếu đang bật) để không bao giờ bật lại bản nam gốc
   try {
     const topW = (typeof window !== 'undefined' && window.parent && window.parent !== window) ? window.parent : (typeof window !== 'undefined' ? window : null);
-    const activeGb = topW && (topW.__DL_GENDERBEND_ACTIVE_RULES__ || JSON.parse(topW.localStorage?.getItem('__DL_GENDERBEND_ACTIVE_RULES_V7__') || '[]'));
+    const activeGb = topW && (topW.__DXD_GENDERBEND_ACTIVE_RULES__ || JSON.parse(topW.localStorage?.getItem('__DXD_GENDERBEND_ACTIVE_RULES_V1__') || '[]'));
     for (const r of Array.isArray(activeGb) ? activeGb : []) {
       if (!r || !r.is_genderbend) continue;
       for (const bc of Array.isArray(r.base_comments) ? r.base_comments : []) _gbOverridden.add(String(bc).trim());

@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE core-gia-hao.js 2.5.2
+// DXD-VN-REMOTE core-gia-hao.js 2.6.0
 // DxD Cốt Lõi · Toàn Viên Gia Hào
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";

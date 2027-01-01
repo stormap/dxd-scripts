@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE core-o-nhiem.js 2.5.2
+// DXD-VN-REMOTE core-o-nhiem.js 2.6.0
 // DxD Cốt Lõi · Thần Vực Ô Nhiễm
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
