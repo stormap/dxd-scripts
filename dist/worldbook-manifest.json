@@ -1,8 +1,8 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "name": "【Mira】Vũ Trụ High School DxD - V2.5",
-  "bookHash": "0760442bf591",
-  "coreHash": "12e14715b7b0",
+  "bookHash": "1e4372037899",
+  "coreHash": "174f699eaa35",
   "coreNames": [
     "[initvar] Khởi tạo biến số",
     "[mvu_update] Quy tắc cập nhật biến số",
@@ -23,14 +23,14 @@
     {
       "file": "worldbook-1.json",
       "count": 96,
-      "bytes": 1401852,
-      "h53": "043d9e4d836d74"
+      "bytes": 1401839,
+      "h53": "0ea49fbc09b200"
     },
     {
       "file": "worldbook-2.json",
       "count": 96,
-      "bytes": 828744,
-      "h53": "04a0137f0511f0"
+      "bytes": 828741,
+      "h53": "079e11cb0802c8"
     },
     {
       "file": "worldbook-3.json",
@@ -203,7 +203,7 @@
       "12276c1e554c78"
     ],
     "Hệ thống sức mạnh High School DxD": [
-      "0fc36c14da8c7e"
+      "1c9df7add9325f"
     ],
     "Thế giới quan·Chung": [
       "1a2188ac97c273"
@@ -233,7 +233,7 @@
       "0a97978ecc8566"
     ],
     "DxD Sau Chương hồi cốt truyện": [
-      "0352c4bec35781"
+      "184a867d9ef682"
     ],
     "Shin DxD Chương hồi cốt truyện": [
       "093be869dc8bf5"
@@ -358,8 +358,8 @@
     "Quyết Chiến Khải Huyền Thiên · Màn thứ ba: Lucifer tự do đến trường và đại chiến Hoàng Thú 666": [
       "1462a7b851b468"
     ],
-    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ nhất: Gremory của lễ tốt nghiệp và tân Thượng Cấp Ác Quỷ": [
-      "096856832d1772"
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ nhất: Gremory của lễ tốt nghiệp và tân Thượng Cấp Sơ Giai": [
+      "1ab17d38d87590"
     ],
     "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ hai: Lễ rửa tội tân sinh và bài ca tình yêu của thiên thần": [
       "06de2758c91b44"

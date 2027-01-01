@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE workshop.js 2.6.0
+// DXD-VN-REMOTE workshop.js 2.6.1
 (() => {
 'use strict';
 // shared/douluo.js

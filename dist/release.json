@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "major": 2,
   "repo": "stormap/dxd-scripts",
   "cdns": [
@@ -16,7 +16,7 @@
   ],
   "wait": 4500,
   "notes": [
-    "v2.6.0 (Đại Tu Giao Diện Hồng Liên Gremory, Nhân Vật Động DxD & Kho Bản Lưu Riêng Biệt):",
+    "v2.6.1 (Đại Tu Giao Diện Hồng Liên Gremory, Nhân Vật Động DxD & Kho Bản Lưu Riêng Biệt):",
     "  • Thiết kế lại toàn diện CSS Khai cuộc, Thanh trạng thái & Chính văn theo phong cách High School DxD (Đỏ Hồng Liên Gremory · Vàng Long Đế · Ngọc Lục Bảo Boosted Gear, Ấn ma pháp 12 đỉnh xoay động, hiệu ứng kính mờ Minh Giới).",
     "  • Tích hợp 4 video hoạt ảnh .mp4 High School DxD chính thức cho 4 thời kỳ (lavinia.mp4, rias.mp4, ophis.mp4, ingvild.mp4) cùng 37 ảnh đại diện nhân vật nguyên tác.",
     "  • Tách biệt hoàn toàn kho Bản lưu & bộ nhớ đệm cục bộ khỏi thẻ Đấu La, tích hợp sẵn 4 bản lưu thân phận mẫu High School DxD."
@@ -538,16 +538,16 @@
   ],
   "book": {
     "name": "【Mira】Vũ Trụ High School DxD - V2.5",
-    "bookHash": "0760442bf591",
-    "version": "2.6.0",
+    "bookHash": "1e4372037899",
+    "version": "2.6.1",
     "count": 381
   },
   "openingMedia": {
     "repo": "stormap/dxd-scripts",
     "branch": "main",
-    "ref": "2.6.0",
+    "ref": "2.6.1",
     "prefix": "dist/opening/videos/",
-    "version": "2.6.0",
+    "version": "2.6.1",
     "ready": true,
     "totalBytes": 16974912,
     "videos": [

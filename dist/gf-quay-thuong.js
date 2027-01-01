@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-quay-thuong.js 2.6.0
+// DXD-VN-REMOTE gf-quay-thuong.js 2.6.1
 // DxD Bàn Tay Vàng · Quay Thưởng
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
@@ -176,7 +176,7 @@ function realmTextOfPower(power, part) {
   if (lv >= 91) return `Tương đương Cấp Ma Vương cấp ${lv}`;
   if (lv === 90) return 'Tương đương Chuẩn Phong Hào cấp 90';
   const idx = clampN(Math.ceil(lv / 10) - 1, 0, 8);
-  const titles = ['Phàm Nhân Giác Tỉnh', 'Hạ Cấp Sơ Giai', 'Hạ Cấp Đỉnh Phong', 'Trung Cấp Thực Chiến', 'Trung Cấp Tinh Anh', 'Thượng Cấp Ác Quỷ', 'Thượng Cấp Đỉnh Phong', 'Tối Thượng Cấp', 'Chuẩn Ma Vương'];
+  const titles = ['Phàm Nhân Giác Tỉnh', 'Hạ Cấp Sơ Giai', 'Hạ Cấp Đỉnh Phong', 'Trung Cấp Thực Chiến', 'Trung Cấp Tinh Anh', 'Thượng Cấp Sơ Giai', 'Thượng Cấp Đỉnh Phong', 'Tối Thượng Cấp', 'Chuẩn Ma Vương'];
   return `Tương đương ${titles[idx]} cấp ${lv}`;
 }
 

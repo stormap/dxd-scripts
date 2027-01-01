@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-long-than-dam.js 2.6.0
+// DXD-VN-REMOTE gf-long-than-dam.js 2.6.1
 const registerMvuSchema = typeof window.registerMvuSchema === 'function' ? window.registerMvuSchema.bind(window) : undefined;
 
 const W = (() => { try { return window.parent && window.parent !== window && window.parent.document ? window.parent : window; } catch { return window; } })();
@@ -748,7 +748,7 @@ function inspectNpcPower(name, stat) {
     else if (lv >= 80) title = 'Chuẩn Ma Vương';
     else if (lv >= 70) title = 'Tối Thượng Cấp';
     else if (lv >= 60) title = 'Thượng Cấp Đỉnh Phong';
-    else if (lv >= 50) title = 'Thượng Cấp Ác Quỷ';
+    else if (lv >= 50) title = 'Thượng Cấp Sơ Giai';
     else if (lv >= 40) title = 'Trung Cấp Tinh Anh';
     else if (lv >= 30) title = 'Trung Cấp Thực Chiến';
     else if (lv >= 20) title = 'Hạ Cấp Đỉnh Phong';

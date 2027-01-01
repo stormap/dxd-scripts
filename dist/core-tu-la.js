@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE core-tu-la.js 2.6.0
+// DXD-VN-REMOTE core-tu-la.js 2.6.1
 // DxD Cốt Lõi · Y Quan Tu La
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";

@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-tham-lam.js 2.6.0
+// DXD-VN-REMOTE gf-tham-lam.js 2.6.1
 // DxD Bàn Tay Vàng · Thâm Lam Cộng Điểm
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
@@ -175,7 +175,7 @@ function realmTextOfPower(power, part) {
   if (lv >= 91) return `Tương đương Cấp Ma Vương cấp ${lv}`;
   if (lv === 90) return 'Tương đương Chuẩn Phong Hào cấp 90';
   const idx = clampN(Math.ceil(lv / 10) - 1, 0, 8);
-  const titles = ['Phàm Nhân Giác Tỉnh', 'Hạ Cấp Sơ Giai', 'Hạ Cấp Đỉnh Phong', 'Trung Cấp Thực Chiến', 'Trung Cấp Tinh Anh', 'Thượng Cấp Ác Quỷ', 'Thượng Cấp Đỉnh Phong', 'Tối Thượng Cấp', 'Chuẩn Ma Vương'];
+  const titles = ['Phàm Nhân Giác Tỉnh', 'Hạ Cấp Sơ Giai', 'Hạ Cấp Đỉnh Phong', 'Trung Cấp Thực Chiến', 'Trung Cấp Tinh Anh', 'Thượng Cấp Sơ Giai', 'Thượng Cấp Đỉnh Phong', 'Tối Thượng Cấp', 'Chuẩn Ma Vương'];
   return `Tương đương ${titles[idx]} cấp ${lv}`;
 }
 
@@ -2851,7 +2851,7 @@ function limitTierOf(p, part) {
   return Object.prototype.hasOwnProperty.call(LIMIT_TIER_BONUS, t) ? t : null;
 }
 
-const TITLES = ['Phàm Nhân Giác Tỉnh', 'Hạ Cấp Sơ Giai', 'Hạ Cấp Đỉnh Phong', 'Trung Cấp Thực Chiến', 'Trung Cấp Tinh Anh', 'Thượng Cấp Ác Quỷ', 'Thượng Cấp Đỉnh Phong', 'Tối Thượng Cấp', 'Chuẩn Ma Vương', 'Cấp Ma Vương'];
+const TITLES = ['Phàm Nhân Giác Tỉnh', 'Hạ Cấp Sơ Giai', 'Hạ Cấp Đỉnh Phong', 'Trung Cấp Thực Chiến', 'Trung Cấp Tinh Anh', 'Thượng Cấp Sơ Giai', 'Thượng Cấp Đỉnh Phong', 'Tối Thượng Cấp', 'Chuẩn Ma Vương', 'Cấp Ma Vương'];
 function beastTitle(years, fierce) {
   if (!isNum(years)) return 'Sinh vật thần thoại';
   if (years >= 1e6) return 'Long Vương Thần Thoại';
@@ -3213,7 +3213,7 @@ function exGateReason(h, reqLv, targetLabel) {
   if (need <= 1) return null;
   const cur = exHeroEffLv(h);
   if (cur >= need) return null;
-  const map = { 30: 'Trung Cấp Thực Chiến cấp 30', 40: 'Trung Cấp Tinh Anh cấp 40', 45: 'Trung Cấp Tinh Anh cấp 45', 50: 'Thượng Cấp Ác Quỷ cấp 50', 60: 'Thượng Cấp Đỉnh Phong cấp 60', 65: 'Thượng Cấp Đỉnh Phong cấp 65', 70: 'Tối Thượng Cấp cấp 70', 75: 'Tối Thượng Cấp cấp 75', 80: 'Chuẩn Ma Vương cấp 80', 85: 'Chuẩn Ma Vương cấp 85', 90: 'Cấp Ma Vương cấp 90', 99: 'Cấp Thiên Long cấp 99' };
+  const map = { 30: 'Trung Cấp Thực Chiến cấp 30', 40: 'Trung Cấp Tinh Anh cấp 40', 45: 'Trung Cấp Tinh Anh cấp 45', 50: 'Thượng Cấp Sơ Giai cấp 50', 60: 'Thượng Cấp Đỉnh Phong cấp 60', 65: 'Thượng Cấp Đỉnh Phong cấp 65', 70: 'Tối Thượng Cấp cấp 70', 75: 'Tối Thượng Cấp cấp 75', 80: 'Chuẩn Ma Vương cấp 80', 85: 'Chuẩn Ma Vương cấp 85', 90: 'Cấp Ma Vương cấp 90', 99: 'Cấp Thiên Long cấp 99' };
   return `Bình cảnh tu vi: Cần đạt ${map[need] || `cấp ${need}`} để mở khóa ${targetLabel || 'bậc tiếp theo'}`;
 }
 

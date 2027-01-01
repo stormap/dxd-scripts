@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE fem-ctrl.js 2.6.0
+// DXD-VN-REMOTE fem-ctrl.js 2.6.1
 /**
  * @name Bộ điều khiển Nữ Hóa & Thế Giới Thư High School DxD
  * @description Sleek Dark Scrollbar + Compact Data-Driven Rules + Shadow DOM Isolation + Context-Key Guard + Epoch Race-Guard (Hologram V7.5.2)
