@@ -1,0 +1,1193 @@
+{
+  "version": "2.5.2",
+  "name": "【Mira】Vũ Trụ High School DxD - V2.5",
+  "bookHash": "09c5fc9bf4fc",
+  "coreHash": "1ffa70661258",
+  "coreNames": [
+    "[initvar] Khởi tạo biến số",
+    "[mvu_update] Quy tắc cập nhật biến số",
+    "[mvu_update] Định dạng xuất biến số",
+    "Hiển thị biến số",
+    "Hệ thống sức mạnh High School DxD",
+    "Định dạng",
+    "Cốt lõi tự sự·Toàn Viên Gia Hào·Thiết lập",
+    "Cốt lõi tự sự·Toàn Viên Gia Hào·Thẩm tra",
+    "Bàn tay vàng·Quay Thưởng·Thiết lập",
+    "[mvu_update]Bàn tay vàng·Quay Thưởng·Quy tắc cập nhật biến số",
+    "Cốt lõi tự sự·Tiền Trần Hồi Hưởng·Thiết lập",
+    "Cốt lõi tự sự·Tiền Trần Hồi Hưởng·Thẩm tra",
+    "[mvu_update]Cốt lõi tự sự·Tiền Trần Hồi Hưởng·Quy tắc cập nhật biến số"
+  ],
+  "count": 381,
+  "parts": [
+    {
+      "file": "worldbook-1.json",
+      "count": 96,
+      "bytes": 1401850,
+      "h53": "09295de5c68ef8"
+    },
+    {
+      "file": "worldbook-2.json",
+      "count": 96,
+      "bytes": 828744,
+      "h53": "04a0137f0511f0"
+    },
+    {
+      "file": "worldbook-3.json",
+      "count": 96,
+      "bytes": 466106,
+      "h53": "1c7e77e8dabab3"
+    },
+    {
+      "file": "worldbook-4.json",
+      "count": 93,
+      "bytes": 799204,
+      "h53": "073b2685073b25"
+    }
+  ],
+  "known": {
+    "[initvar] Khởi tạo biến số": [
+      "15fde03e2e3072"
+    ],
+    "Bắt đầu mục lục cốt truyện": [
+      "1e3a0cc9763dee"
+    ],
+    "Cốt lõi tự sự·Vạn Niên Hắc Mạc·Thiết lập": [
+      "18f015d7683cf6"
+    ],
+    "Cốt lõi tự sự·Thần Vực Ô Nhiễm·Thẩm tra": [
+      "1df69dd961ef9c"
+    ],
+    "Cốt lõi tự sự·Tố Giảm Cầu Không·Thẩm tra": [
+      "085f98548389cb"
+    ],
+    "Cốt lõi tự sự·Chư Thần Vây Xem·Thiết lập": [
+      "1c108829f3e63e"
+    ],
+    "Cốt lõi tự sự·Chư Thiên Liệp Trường·Thiết lập": [
+      "066aada651abdf"
+    ],
+    "[mvu_update]Bàn tay vàng·Chư Thiên Đánh Thuê·Quy tắc cập nhật biến số": [
+      "1bdee051994af7"
+    ],
+    "[mvu_update]Bàn tay vàng·Điểm Danh Check-in·Quy tắc cập nhật biến số": [
+      "0ca230d9a0732c"
+    ],
+    "[mvu_update]Bàn tay vàng·Quay Thưởng·Quy tắc cập nhật biến số": [
+      "17ca818fef2d50"
+    ],
+    "[mvu_update]Bàn tay vàng·Nhóm Chat Xuyên Thời Đại·Quy tắc cập nhật biến số": [
+      "05ad0665c09af7"
+    ],
+    "[mvu_update]Bàn tay vàng·Nhóm Chat Chư Thiên·Quy tắc cập nhật biến số": [
+      "13b62f83022261"
+    ],
+    "Bổ sung định dạng · Biểu cảm sai phân": [
+      "14edbe90409f1c"
+    ],
+    "Cốt lõi tự sự·Tiền Trần Hồi Hưởng·Thẩm tra": [
+      "1d50bc2c64fa85"
+    ],
+    "Bàn tay vàng·Nhũ Long Thần Huyết·Thiết lập": [
+      "0fae07563d46c7"
+    ],
+    "[mvu_update] Quy tắc cập nhật biến số": [
+      "168858167eef9d"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Vạn Niên Hắc Mạc·Quy tắc cập nhật biến số": [
+      "1af2fdedf9c0e6"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Toàn Viên Gia Hào·Quy tắc cập nhật biến số": [
+      "0a39dbfa2a520f"
+    ],
+    "Cốt lõi tự sự·Tố Giảm Cầu Không·Thiết lập": [
+      "1d36ebfc1b82dc"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Chư Thần Vây Xem·Quy tắc cập nhật biến số": [
+      "010c1ee7b88d1f"
+    ],
+    "Cốt lõi tự sự·Chư Thiên Liệp Trường·Thẩm tra": [
+      "1ed8b4627383c9"
+    ],
+    "[mvu_update]Bàn tay vàng·Mô Phỏng Tương Lai·Quy tắc cập nhật biến số": [
+      "1fe2263d446a79"
+    ],
+    "Bàn tay vàng·Thâm Lam Cộng Điểm·Thiết lập": [
+      "13a6f0617fd2b1"
+    ],
+    "Bàn tay vàng·Điểm Danh Check-in·Thiết lập": [
+      "0400f2d222e908"
+    ],
+    "Tra cứu nhanh Quyến thuộc": [
+      "0f343bbefdfe27"
+    ],
+    "[mvu_update]Bàn tay vàng·Nhũ Long Thần Huyết·Quy tắc cập nhật biến số": [
+      "018f1d8c716050"
+    ],
+    "[mvu_update] Định dạng xuất biến số": [
+      "1e1b68415845fb"
+    ],
+    "Định dạng": [
+      "0e533f22696ed9"
+    ],
+    "Bắt đầu chỉ dẫn nguyên tác": [
+      "187cd66b08cccb"
+    ],
+    "Kết thúc chỉ dẫn nguyên tác": [
+      "0b1300a8e5f302"
+    ],
+    "Chống toàn tri": [
+      "18cc6f6339b213"
+    ],
+    "Cốt lõi tự sự·Vạn Niên Hắc Mạc·Thẩm tra": [
+      "0f71019b845cba"
+    ],
+    "Cốt lõi tự sự·Toàn Viên Gia Hào·Thiết lập": [
+      "093c8e150bc726"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Thần Vực Ô Nhiễm·Quy tắc cập nhật biến số": [
+      "0e837c8e8ddd06"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Tố Giảm Cầu Không·Quy tắc cập nhật biến số": [
+      "197b285296b117"
+    ],
+    "Cốt lõi tự sự·Y Quan Tu La·Thiết lập": [
+      "0dc08f79d00427"
+    ],
+    "Bàn tay vàng·Mô Phỏng Tương Lai·Thiết lập": [
+      "1f9818ed39f250"
+    ],
+    "[mvu_update]Bàn tay vàng·Thâm Lam Cộng Điểm·Quy tắc cập nhật biến số": [
+      "1d649c66177a4f"
+    ],
+    "Bàn tay vàng·Quay Thưởng·Thiết lập": [
+      "11231ad53a7bf7"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Tiền Trần Hồi Hưởng·Quy tắc cập nhật biến số": [
+      "040c17c0bac868"
+    ],
+    "Hiển thị biến số": [
+      "0db19094e9dde2"
+    ],
+    "Kết thúc mục lục cốt truyện": [
+      "0d3dd48a0eea9a"
+    ],
+    "Cốt lõi tự sự·Toàn Viên Gia Hào·Thẩm tra": [
+      "0a75514ecaeab9"
+    ],
+    "Cốt lõi tự sự·Thần Vực Ô Nhiễm·Thiết lập": [
+      "0301111bd7286f"
+    ],
+    "Cốt lõi tự sự·Chư Thần Vây Xem·Thẩm tra": [
+      "11d30db9a9a937"
+    ],
+    "Cốt lõi tự sự·Y Quan Tu La·Thẩm tra": [
+      "16fba9c5b16371"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Y Quan Tu La·Quy tắc cập nhật biến số": [
+      "0b65289625363e"
+    ],
+    "[mvu_update]Cốt lõi tự sự·Chư Thiên Liệp Trường·Quy tắc cập nhật biến số": [
+      "1d9efe38272614"
+    ],
+    "Bàn tay vàng·Chư Thiên Đánh Thuê·Thiết lập": [
+      "110486ea7c7933"
+    ],
+    "Bàn tay vàng·Nhóm Chat Xuyên Thời Đại·Thiết lập": [
+      "1f89742ededae2"
+    ],
+    "Bàn tay vàng·Nhóm Chat Chư Thiên·Thiết lập": [
+      "17b186bdd5e1ca"
+    ],
+    "Cốt lõi tự sự·Tiền Trần Hồi Hưởng·Thiết lập": [
+      "12276c1e554c78"
+    ],
+    "Hệ thống sức mạnh High School DxD": [
+      "0fc36c14da8c7e"
+    ],
+    "Thế giới quan·Chung": [
+      "1a2188ac97c273"
+    ],
+    "Thế giới quan·DxD Đầu·Câu Lạc Bộ Nghiên Cứu Huyền Bí": [
+      "1b727eedda38b9"
+    ],
+    "Thế giới quan·DxD Đầu·Nhà Hyoudou Issei": [
+      "01418b7a10bdf3"
+    ],
+    "Thế giới quan·DxD Đầu·Lâu Đài Gremory Minh Giới": [
+      "10d22d4dc321cb"
+    ],
+    "Thế giới quan·DxD Đầu·Đấu Trường Rating Game": [
+      "01c2ce323e269f"
+    ],
+    "Thế giới quan·Shin DxD·Giải Đấu Thế Giới Azazel Cup": [
+      "011caafa7669f8"
+    ],
+    "Thế giới quan·Tiền Truyện·Biên Niên Sử Chiến Tranh Tam Phương": [
+      "0be4ba08755608"
+    ],
+    "Tiền Truyện Chương hồi cốt truyện": [
+      "09533207ab1c6b"
+    ],
+    "DxD Đầu Chương hồi cốt truyện": [
+      "0a97978ecc8566"
+    ],
+    "DxD Sau Chương hồi cốt truyện": [
+      "0352c4bec35781"
+    ],
+    "Shin DxD Chương hồi cốt truyện": [
+      "093be869dc8bf5"
+    ],
+    "Tổng quan nhân vật Tiền Truyện": [
+      "1d03c8d29545a7"
+    ],
+    "Tổng quan nhân vật DxD Đầu": [
+      "12c26014a5fddb"
+    ],
+    "Tổng quan nhân vật DxD Sau": [
+      "088f41de22fcbb"
+    ],
+    "Tổng quan nhân vật Shin DxD": [
+      "1a2c48130aa58f"
+    ],
+    "Biên Niên Sử Tam Giới Thiên Tiền Sử · Màn thứ nhất: Đại chiến Ba Thế Lực và sự ngã xuống của Thần": [
+      "014f710b9a515c"
+    ],
+    "Biên Niên Sử Tam Giới Thiên Tiền Sử · Màn thứ hai: Kỷ nguyên số không Minh Giới và cải cách Quân Cờ Ác Quỷ": [
+      "00dc956281ffbf"
+    ],
+    "Biên Niên Sử Tam Giới Thiên Tiền Sử · Màn thứ ba: Bi kịch Kế hoạch Thánh Kiếm và biến cố Ngũ Đại Tông Gia": [
+      "1233be8c5d3c1b"
+    ],
+    "Cẩu Thần Sa Ngã Thiên · Màn thứ nhất: Thảm kịch du thuyền và lưỡi kiếm sinh ra trong bóng tối": [
+      "1b8ee10eb44559"
+    ],
+    "Cẩu Thần Sa Ngã Thiên · Màn thứ hai: Nhẫn Cẩu hiện thân cùng cuộc săn Tứ Hung": [
+      "00a0f6e8c34f1d"
+    ],
+    "Cẩu Thần Sa Ngã Thiên · Màn thứ ba: Tia lửa Himejima và trận huyết chiến Okunoin": [
+      "04b2ce092e3099"
+    ],
+    "Giao Điểm Định Mệnh Thiên · Màn thứ nhất: Đội Slash Dog thành lập và đêm trước Kuoh": [
+      "0648ad5bea1d4b"
+    ],
+    "Học Viện Kuoh Thiên Tiền Sử · Màn thứ nhất: Hai danh môn Gremory và Sitri trấn giữ Thị trấn Kuoh": [
+      "1499aefb0e9b48"
+    ],
+    "Khởi Nguyên Xích Long Thiên · Màn thứ nhất: Ác quỷ ở dãy nhà cũ và tiếng gầm Xích Long Đế": [
+      "0da5bd2e933fcb"
+    ],
+    "Khởi Nguyên Xích Long Thiên · Màn thứ hai: Phượng hoàng bất tử của dãy nhà chiến đấu": [
+      "05923e0df9d5ea"
+    ],
+    "Thánh Kiếm Và Hòa Ước Thiên · Màn thứ nhất: Thanh gươm Excalibur dưới ánh trăng sân trường": [
+      "0f38c3455cb8ac"
+    ],
+    "Thánh Kiếm Và Hòa Ước Thiên · Màn thứ hai: Ma cà rồng lớp học ngưng đọng và Hội đàm Tam Phương": [
+      "1a47276a3f2091"
+    ],
+    "Đặc Huấn Minh Giới Thiên · Màn thứ nhất: Mèo địa ngục và quyết đấu Gremory đối chiến Sitri": [
+      "1cabfc444cd443"
+    ],
+    "Đặc Huấn Minh Giới Thiên · Màn thứ hai: Ánh sáng thánh sau nhà thi đấu và Bá Long bạo tẩu": [
+      "01ae004baea614"
+    ],
+    "Đặc Huấn Minh Giới Thiên · Màn thứ ba: Hoàng hôn chư thần Ragnarok sau giờ học": [
+      "0200d81ddb61f9"
+    ],
+    "Phong Ba Học Đường Thiên · Màn thứ nhất: Công việc của ác quỷ và những ủy thác kỳ quặc": [
+      "18e4a6a1d3c7e3"
+    ],
+    "Phong Ba Học Đường Thiên · Màn thứ hai: Thường ngày ác quỷ trung học: Ảo tưởng và đặc huấn": [
+      "1a0dbb130d6337"
+    ],
+    "Phong Ba Học Đường Thiên · Màn thứ ba: Đặc quyền Minh Giới: Tạp chí ảo tưởng và bí mật": [
+      "1c786fde4249b8"
+    ],
+    "Lửa Thử Vàng Kyoto Thiên · Màn thứ nhất: Chuyến dã ngoại Pandemonium nơi cố đô Kyoto": [
+      "1bfb107d07508a"
+    ],
+    "Lửa Thử Vàng Kyoto Thiên · Màn thứ hai: Trái tim Sư Tử Bael giữa lễ hội trường Kuoh": [
+      "00816940f16bfd"
+    ],
+    "Anh Hùng Phái Tập Kích Thiên · Màn thứ nhất: Kỳ thi thăng cấp Trung cấp và Vô Hạn Long Thần": [
+      "0037ae2497febe"
+    ],
+    "Anh Hùng Phái Tập Kích Thiên · Màn thứ hai: Những anh hùng học phụ đạo và Chân Nữ Hoàng Đỏ": [
+      "1e86e8a6a3ecf2"
+    ],
+    "Anh Hùng Phái Tập Kích Thiên · Màn thứ ba: Lần đầu tiên chỉ thuộc về cậu giữa bầu trời Minh Giới": [
+      "06ee178bbd12ff"
+    ],
+    "Hỗn Độn Họa Đoàn Thiên Tiền Sử · Màn thứ nhất: Sự trỗi dậy của Qlippoth và bóng tối Hoàng Thú 666": [
+      "1003391e9d572d"
+    ],
+    "Pháp Sư Và Kỵ Sĩ Thiên · Màn thứ nhất: Tín hiệu khẩn Issei SOS và sóng gió học đường": [
+      "0d07fe29af729c"
+    ],
+    "Pháp Sư Và Kỵ Sĩ Thiên · Màn thứ hai: Pháp sư tư vấn hướng nghiệp và hiệp hội Grauzauberer": [
+      "0f2dc59bbeea3b"
+    ],
+    "Pháp Sư Và Kỵ Sĩ Thiên · Màn thứ ba: Hắc kỵ sĩ nơi ngập nắng và lời tỏ tình đỏ thẫm": [
+      "143488b83f5e6a"
+    ],
+    "Pháp Sư Và Kỵ Sĩ Thiên · Màn thứ tư: Thiên thần chuyển sinh phát cuồng: Bản đa tấu hỗn loạn": [
+      "183f8db822b7e5"
+    ],
+    "Pháp Sư Và Kỵ Sĩ Thiên · Màn thứ năm: Hãy tôn thờ đi! Thiếu nữ Long Thần giáng lâm nhà Hyoudou": [
+      "0fa82e48b8e608"
+    ],
+    "Huyết Tộc Và Bắc Âu Thiên · Màn thứ nhất: Daywalker buổi học ngoại khóa và lâu đài Tepes": [
+      "0f13f866e52a1f"
+    ],
+    "Huyết Tộc Và Bắc Âu Thiên · Màn thứ hai: Valkyrie thực tập giáo viên và mặt trận Qlippoth": [
+      "15a0a42c7273bc"
+    ],
+    "Huyết Tộc Và Bắc Âu Thiên · Màn thứ ba: Thiên thần hài hước đêm Giáng sinh thánh thiện": [
+      "0c63c7816024c7"
+    ],
+    "Huyết Tộc Và Bắc Âu Thiên · Màn thứ tư: Thập tự x Khủng hoảng: Khúc dạo đầu của gắn kết": [
+      "1551648e43b851"
+    ],
+    "Quyết Chiến Khải Huyền Thiên · Màn thứ nhất: Thánh kiếm Durandal giữa cuộc tổng tuyển cử Giáo hội": [
+      "041746c8e9e846"
+    ],
+    "Quyết Chiến Khải Huyền Thiên · Màn thứ hai: Belial tư vấn hướng nghiệp và Long Thần Hóa thức tỉnh": [
+      "108ce2105f0bc3"
+    ],
+    "Quyết Chiến Khải Huyền Thiên · Màn thứ ba: Lucifer tự do đến trường và đại chiến Hoàng Thú 666": [
+      "1462a7b851b468"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ nhất: Gremory của lễ tốt nghiệp và tân Thượng Cấp Ác Quỷ": [
+      "096856832d1772"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ hai: Lễ rửa tội tân sinh và bài ca tình yêu của thiên thần": [
+      "06de2758c91b44"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ ba: Át chủ bài Joker giữa đại hội thể thao học viện": [
+      "17a0930dc120f3"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ tư: Hội học sinh và Leviathan: Minh chứng của anh hùng": [
+      "03bc0166b230e1"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ năm: Tử thần của buổi học ngoại khóa và bóng tối Minh Phủ": [
+      "130cb5d3e7cbb4"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ sáu: Cây thế giới Yggdrasil của khóa học mùa hè": [
+      "1e8aa59f6897f3"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ bảy: Thử thách của siêu anh hùng đặc nhiếp Minh Giới": [
+      "0726dd1603855e"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ tám: Xin hỏi hôm nay ngài có muốn gọi chút ác quỷ không": [
+      "0dee25b4b8ed33"
+    ],
+    "Tốt Nghiệp Và Vòng Loại Thiên · Màn thứ chín: Tổ tiên đại nhân nhà Gremory là kẻ phá bĩnh": [
+      "03e672014a6b87"
+    ],
+    "Giải Đấu Thế Giới Thiên Tiền Sử · Màn thứ nhất: Hiệp ước Azazel Cup và mưu đồ Liên minh Chúa tể Địa Ngục": [
+      "026edec9fdbb2d"
+    ],
+    "Đấu Trường Quốc Tế Thiên · Màn thứ nhất: Xích Long Đế học kỳ mới và khúc ca biển xanh Leviathan": [
+      "188350551bb2ea"
+    ],
+    "Đấu Trường Quốc Tế Thiên · Màn thứ hai: Công chúa hủy diệt kỳ thi thực lực — Đại chiến Issei đấu Rias": [
+      "0f598c6b211547"
+    ],
+    "Đấu Trường Quốc Tế Thiên · Màn thứ ba: Tắm nắng chuyến dã ngoại — Quyết đấu Sư Tử Vương Bael": [
+      "14b9d5f75367fe"
+    ],
+    "Đấu Trường Quốc Tế Thiên · Màn thứ tư: Vương quốc du học quyết chiến và Tà Thần Cơ Giới": [
+      "055df7d0aa1b4e"
+    ],
+    "Hồng Tuyến Tương Lai Thiên · Màn thứ nhất: Ba mươi năm sau và sợi dây đỏ kết nối tương lai": [
+      "0d4163cc8296b0"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Kiba Yuuko (nữ hóa của Kiba Yuuto)": [
+      "02e0889e093a1f"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Gasper Vladi (thiếu nữ Ma cà rồng bản nữ)": [
+      "1fe17c5a6f2dce"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Valiria Lucifer (nữ hóa của Bạch Long Hoàng Vali)": [
+      "0c2c4d33390f9b"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Saira Bael (nữ hóa của Sư Tử Vương Sairaorg)": [
+      "1c2ee9c1a8a799"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Hyoudou Issei (nữ hóa Xích Long Cơ)": [
+      "1c529eb1d13388"
+    ],
+    "[Tự chọn]-[Tiền Truyện]-Nhân vật-Ikuse Tobiko (nữ hóa của Nhẫn Cẩu Tobio)": [
+      "1ad8906fb34b2f"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Sirzechs Lucifer (nữ hóa Hồng Phát Nữ Ma Vương)": [
+      "09ccd552c68706"
+    ],
+    "[Tự chọn]-[Tiền Truyện]-Nhân vật-Azazel (nữ hóa Nữ Tổng Đốc Đọa Thiên Sứ)": [
+      "157daf4bc345f1"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Saji Genshiko (nữ hóa của Saji Genshirou)": [
+      "13641404a6983c"
+    ],
+    "[Tự chọn]-[DxD Đầu]-Nhân vật-Tào Tháo (nữ hóa Nữ Đế Hoàng Hôn Thánh Thương)": [
+      "1be2fe9346bfd1"
+    ],
+    "Rias Gremory": [
+      "1f1dbd6d912731"
+    ],
+    "Asia Argento": [
+      "14ddd4825819db"
+    ],
+    "Himejima Akeno": [
+      "0f77c4011b5637"
+    ],
+    "Toujou Koneko": [
+      "1055b3f91a4ab7"
+    ],
+    "Xenovia Quarta": [
+      "139a67a73d072a"
+    ],
+    "Ophis": [
+      "1474d78ddd6a95"
+    ],
+    "Shidou Irina": [
+      "027cc09eb1a9f2"
+    ],
+    "Kiba Yuuto": [
+      "0bcada99678c07"
+    ],
+    "Gasper Vladi": [
+      "15b5e776794d67"
+    ],
+    "Vali Lucifer": [
+      "14f7a66e6778ec"
+    ],
+    "Ladora Bune": [
+      "0b3c59d530c550"
+    ],
+    "Coriana Andrealphus": [
+      "1febcbdbb92b98"
+    ],
+    "Misteeta Sabnock": [
+      "0c81c318c48627"
+    ],
+    "Beluga Furcas": [
+      "1ed7847810b459"
+    ],
+    "Liban Crocell": [
+      "089913b81d1ca2"
+    ],
+    "Magdaran Bael": [
+      "1a010270da9cb7"
+    ],
+    "Siktoz Barbatos": [
+      "024dad499fdf67"
+    ],
+    "Vives Furfur": [
+      "0d95962c019162"
+    ],
+    "Tông chủ đương nhiệm nhà Bael": [
+      "1e985cba0e5380"
+    ],
+    "Riser Phenex": [
+      "09b3b24ef085b5"
+    ],
+    "Sirzechs Gremory": [
+      "0f13cd88318d57"
+    ],
+    "Azazel": [
+      "168970287d5857"
+    ],
+    "Ruval Phenex": [
+      "0be04dc0952abb"
+    ],
+    "Isabella": [
+      "14521f7821288a"
+    ],
+    "Mihae": [
+      "0941b0bd7d18df"
+    ],
+    "Karlamine": [
+      "0d8bd50fb3c0f4"
+    ],
+    "Siris": [
+      "04403deaeadf7e"
+    ],
+    "Marion": [
+      "13ca4e38c9d4e4"
+    ],
+    "Burent": [
+      "055d2b5967365f"
+    ],
+    "Mira": [
+      "0991c8d2ab7953"
+    ],
+    "Sairaorg Bael": [
+      "0461ae8f80fe9f"
+    ],
+    "Ni": [
+      "145e6f1540a3c3"
+    ],
+    "Li": [
+      "1b74a30b3f4853"
+    ],
+    "Ile": [
+      "1ad76856690d33"
+    ],
+    "Nel": [
+      "088c968d6e94fd"
+    ],
+    "Seekvaira Agares": [
+      "05ff03607c7164"
+    ],
+    "Alvion": [
+      "09c3b3778a8875"
+    ],
+    "Bavel Furcas": [
+      "0152101a952aba"
+    ],
+    "Diehauser Belial": [
+      "0cac609d6d7293"
+    ],
+    "Katrierea Leviathan": [
+      "02c72211cc7581"
+    ],
+    "Creuserey Asmodeus": [
+      "068cb3b7656c37"
+    ],
+    "Tào Tháo": [
+      "074f5bb2c4f875"
+    ],
+    "Shalba Beelzebub": [
+      "10ac31651d4fb9"
+    ],
+    "Rudiger Rosenkreutz": [
+      "0a19fe64f7123c"
+    ],
+    "Nadu Gamigin": [
+      "190cee377899ca"
+    ],
+    "Roygun Belphegor": [
+      "07098638749aae"
+    ],
+    "Bedeze Abaddon": [
+      "0b10b65e79c20e"
+    ],
+    "Lilitifa Vepar": [
+      "0d78d842fc1322"
+    ],
+    "Ainele Vassago": [
+      "00dae36b5c4938"
+    ],
+    "Zatouji": [
+      "19994b6dddde96"
+    ],
+    "Iolava Amon": [
+      "1ad7798c02a7bf"
+    ],
+    "Michael": [
+      "1f65c887c9772b"
+    ],
+    "Saji Genshirou": [
+      "012c507ed3cc61"
+    ],
+    "Gabriel": [
+      "1de3c47448f158"
+    ],
+    "Griselda Quarta": [
+      "149bbeaecd3769"
+    ],
+    "Dulio Gesualdo": [
+      "149810cc222d68"
+    ],
+    "Vasco Strada": [
+      "0e6e155d934425"
+    ],
+    "Lint Sellzen": [
+      "1a562464d0d428"
+    ],
+    "Tosca": [
+      "0b4fda12196e07"
+    ],
+    "Raphael": [
+      "0a4ddf77be2169"
+    ],
+    "Uriel": [
+      "1dd7dbca0f0313"
+    ],
+    "Metatron": [
+      "0f51c4a4ded32b"
+    ],
+    "Mirana Shatarova": [
+      "042ef3062c41ba"
+    ],
+    "Jessica Lagerkvist": [
+      "0cb6d10a7e7df3"
+    ],
+    "Thượng Đế (Thần Kinh Thánh)": [
+      "1751d97afb41d0"
+    ],
+    "Ewald Cristaldi": [
+      "1885e8aeb09336"
+    ],
+    "Diodora Legrenzi": [
+      "02ef1a7e483546"
+    ],
+    "Diethelm Waldseemüller": [
+      "1454a1aa439b1e"
+    ],
+    "Nero Raimondi": [
+      "004236a90a5795"
+    ],
+    "Sandalphon": [
+      "073dc91b4c666c"
+    ],
+    "Raziel": [
+      "01ee9e3face01d"
+    ],
+    "Shinra Kiyotora": [
+      "102690ff4efd05"
+    ],
+    "Lưu Bỉnh Hoán": [
+      "08a657aa5ec507"
+    ],
+    "Zekram Bael": [
+      "0fb98b231a9a27"
+    ],
+    "Shidou Touji": [
+      "1ee3ce27b86206"
+    ],
+    "Raguel": [
+      "07548f0dd00c10"
+    ],
+    "Kokabiel": [
+      "193675d1a389f5"
+    ],
+    "Raynare": [
+      "1e32defdff7030"
+    ],
+    "Shemhazai": [
+      "043aef971c3fb7"
+    ],
+    "Armaros": [
+      "053b03c8b84dc1"
+    ],
+    "Penemue": [
+      "0e8bd2913d06f3"
+    ],
+    "Kalawarner": [
+      "0e65e4e6bfc459"
+    ],
+    "Ma vương Thiết Kim Cương": [
+      "0533b4650c8306"
+    ],
+    "Tamiel": [
+      "087b4e941138ce"
+    ],
+    "Sariel": [
+      "0684b1a2559409"
+    ],
+    "Mittelt": [
+      "15c9b06c74127a"
+    ],
+    "Gogmagog": [
+      "18a6afc7d32614"
+    ],
+    "Siegfried": [
+      "198435ff1c7b19"
+    ],
+    "Heracles": [
+      "1ad4e66d8793d6"
+    ],
+    "Jeanne": [
+      "06e1842fe3f41b"
+    ],
+    "Georg": [
+      "10c15aea07fab3"
+    ],
+    "Leonardo": [
+      "04552c07ed3fe0"
+    ],
+    "Perseus": [
+      "178d483645fe80"
+    ],
+    "Fenrir": [
+      "171fe499c95d50"
+    ],
+    "Mỹ Hầu": [
+      "181a815a152736"
+    ],
+    "Connla": [
+      "1eab1f4e76e077"
+    ],
+    "Macilrio": [
+      "1d3d60aea83273"
+    ],
+    "Rizevim Livan Lucifer": [
+      "07dd9129cc377d"
+    ],
+    "Lilith": [
+      "15859e7aab1498"
+    ],
+    "Euclid Lucifuge": [
+      "18c299b6a2fae0"
+    ],
+    "Hoàng thú Khải Huyền 666 (Trihexa)": [
+      "011098bb9fb68e"
+    ],
+    "Yaegaki Masaomi": [
+      "0301ec1c1f9561"
+    ],
+    "Great Red": [
+      "1e6b5ebe69f4c1"
+    ],
+    "Y Ddraig Goch": [
+      "19daf10c23ce39"
+    ],
+    "Bạch Long Hoàng Albion Gwiber": [
+      "0869a50dbf4004"
+    ],
+    "Arthur Pendragon": [
+      "1c02445c8b6d48"
+    ],
+    "Vritra": [
+      "0f3a65d8b981db"
+    ],
+    "Fafnir": [
+      "1d2e1295372485"
+    ],
+    "Ngọc Long": [
+      "0569810f57409c"
+    ],
+    "Jörmungandr/Midgardsormr": [
+      "1a13ea40fc792f"
+    ],
+    "Tiamat": [
+      "196b18976a78d9"
+    ],
+    "Crom Cruach": [
+      "08e404010fb095"
+    ],
+    "Grendel": [
+      "099f0d9c76447a"
+    ],
+    "Ladon": [
+      "11b339211e6b69"
+    ],
+    "Níðhöggr": [
+      "0438621010f09e"
+    ],
+    "Apep": [
+      "1d96e6567d3273"
+    ],
+    "Odin": [
+      "04f35d1166775a"
+    ],
+    "Aži Dahāka": [
+      "1c06d449a80fb8"
+    ],
+    "Yamata no Orochi": [
+      "166be23760c0c0"
+    ],
+    "Tannin": [
+      "1bc7d198ff7472"
+    ],
+    "Bạo Hoa Tannin": [
+      "14734baca531c6"
+    ],
+    "Samael": [
+      "123553b8db1ae8"
+    ],
+    "Loki": [
+      "05c94254fafb3f"
+    ],
+    "Vidar": [
+      "01284aa804a598"
+    ],
+    "Surtr": [
+      "03830f12b8e169"
+    ],
+    "Hel": [
+      "160401e297cc91"
+    ],
+    "Brynhildr": [
+      "0a98475d2b2595"
+    ],
+    "Sona Sitri": [
+      "1db60dceb40687"
+    ],
+    "Göndul": [
+      "04db174ff72368"
+    ],
+    "Hades": [
+      "1aabe260eb4fd7"
+    ],
+    "Nyx": [
+      "1c2cab57086d04"
+    ],
+    "Typhon": [
+      "1e6d412effa8e3"
+    ],
+    "Apollo": [
+      "1e17f38a29c6c0"
+    ],
+    "Veline": [
+      "191dc984f2a778"
+    ],
+    "Balberith": [
+      "0f30c1bfa5b951"
+    ],
+    "Thần Naraku Tartarus": [
+      "1fb6746399d5e5"
+    ],
+    "Pluto": [
+      "1bc2bba09e48ad"
+    ],
+    "Zeus": [
+      "0a2eb82d474e4c"
+    ],
+    "Rossweisse": [
+      "18bb8a60f7e028"
+    ],
+    "Poseidon": [
+      "1250ae3afc0325"
+    ],
+    "Artemis": [
+      "157034c1baa48b"
+    ],
+    "Thanatos": [
+      "0658364ad6171b"
+    ],
+    "Eros": [
+      "0095a5ae212630"
+    ],
+    "Soneillon": [
+      "0bfc16746120bd"
+    ],
+    "Đế Thích Thiên": [
+      "04686f11cb3432"
+    ],
+    "Đấu Chiến Thắng Phật": [
+      "028fdccfe2f3c7"
+    ],
+    "Angra Mainyu": [
+      "109710c5f348dc"
+    ],
+    "Quan Vũ": [
+      "03604b837df7ed"
+    ],
+    "Sa Ngộ Tĩnh đương nhiệm": [
+      "1c638029cbff8c"
+    ],
+    "Ravel Phenex": [
+      "08839d33a5b4bf"
+    ],
+    "Kunou": [
+      "19bc727944a7dd"
+    ],
+    "Kiryuu Aika": [
+      "0481dac4499d69"
+    ],
+    "Abe Kiyome": [
+      "01589a987c46cb"
+    ],
+    "Meguri Tomoe": [
+      "136270e70b1915"
+    ],
+    "Kusaka Reya": [
+      "1db13b971d5faa"
+    ],
+    "Hanakai Momo": [
+      "141c7663f606f5"
+    ],
+    "Nimura Ruruko": [
+      "0c6e2409f12524"
+    ],
+    "Loup Garou": [
+      "1022be75d0e7d0"
+    ],
+    "Bennia Orcus": [
+      "16a7ad20153af0"
+    ],
+    "Elmenhilde Karnstein": [
+      "1e9202014ed924"
+    ],
+    "Grayfia Lucifuge": [
+      "02450a3e7dd7bf"
+    ],
+    "Valerie Tepes": [
+      "1ce8c297417137"
+    ],
+    "Miraca Vordenburg": [
+      "13539889725a86"
+    ],
+    "Marius Tepes": [
+      "1742e1f39faf06"
+    ],
+    "Regalzeva": [
+      "039eaffb367bf9"
+    ],
+    "Melvazoa": [
+      "07de307795090f"
+    ],
+    "Rugatim": [
+      "1a82f852c9d165"
+    ],
+    "Haze Ilius": [
+      "10d376db0056ad"
+    ],
+    "Luma Idora": [
+      "0fd41547db0952"
+    ],
+    "Selaselbes": [
+      "101f661ed731f5"
+    ],
+    "Drumado": [
+      "124b3be612c6eb"
+    ],
+    "Serafall Leviathan": [
+      "1d109c1acf072c"
+    ],
+    "Rezo Road": [
+      "1c2a67d539c508"
+    ],
+    "Bebebu Su": [
+      "09380ea0881a12"
+    ],
+    "Galvardan": [
+      "010e554237d3d2"
+    ],
+    "Gualdora Quadrat": [
+      "16a4728619f511"
+    ],
+    "Peuba Rekorug": [
+      "104dfcee3c7765"
+    ],
+    "Thiện Thần Lesentras": [
+      "15bb5bcc22c1ae"
+    ],
+    "Thánh Mẫu Thần Chimune Chiposu": [
+      "1aafdd5331c750"
+    ],
+    "Shefara Selaselbes": [
+      "06be260a38a27e"
+    ],
+    "Shiva": [
+      "1c01c18c006c50"
+    ],
+    "Elsa": [
+      "0fa9ad927c4344"
+    ],
+    "Kuroka": [
+      "1d601600010387"
+    ],
+    "Freed Sellzen": [
+      "0b1da4540088a8"
+    ],
+    "Quyến thuộc Sitri (Rook & Knight)": [
+      "0e1f7da0eb6a5f"
+    ],
+    "Gia tộc Gremory": [
+      "190edade84991b"
+    ],
+    "Ma cà rồng": [
+      "1292a07cbb926f"
+    ],
+    "Nhân vật quan trọng khác": [
+      "07f3aae8257a7c"
+    ],
+    "Rồng trong truyền thuyết": [
+      "0992a513fa26a1"
+    ],
+    "Phái Anh hùng Khaos Brigade": [
+      "01eb9fdcd64246"
+    ],
+    "Đội Vali Khaos Brigade": [
+      "1acba4ed690c04"
+    ],
+    "Le Fay Pendragon": [
+      "180582424ed2af"
+    ],
+    "Yasaka": [
+      "130aca18caa2ab"
+    ],
+    "Hyoudou Issei": [
+      "165e1cf55a89bb"
+    ],
+    "Shinra Tsubaki": [
+      "03b0aa9641d7d4"
+    ],
+    "Yura Tsubasa": [
+      "1ee5b503382464"
+    ],
+    "Quyến thuộc Sitri (Bishop)": [
+      "01da2c57705ab3"
+    ],
+    "Xuelan": [
+      "13b6ae9c75030d"
+    ],
+    "Yubelluna": [
+      "134d3dfd39a9f9"
+    ],
+    "Ikuse Tobio": [
+      "10c44b885fae7a"
+    ],
+    "Minagawa Natsume": [
+      "0d992867c1ca41"
+    ],
+    "Samejima Kouki": [
+      "0d1d74a5477e5c"
+    ],
+    "Nanataki Shiguko": [
+      "0d4ec8739ddebb"
+    ],
+    "Koga Hyousuke": [
+      "08092cef382ed9"
+    ],
+    "Baraqiel": [
+      "1d4898716a393d"
+    ],
+    "Lavinia Reni": [
+      "1817a6c5543742"
+    ],
+    "Mephisto": [
+      "1fd7b3d0a4e9c8"
+    ],
+    "Himejima Suzaku": [
+      "043d0798772216"
+    ],
+    "Kushihashi Seiryuu": [
+      "12bee70e43509f"
+    ],
+    "Shinra Byakko": [
+      "142fb2b465d992"
+    ],
+    "Doumon Genbu": [
+      "1305ad0c810b86"
+    ],
+    "Nakiri Nakagami Ouryuu": [
+      "141ef2ff395dbd"
+    ],
+    "Himejima Shuri": [
+      "0410c1f3ce5bad"
+    ],
+    "Nakiri Kouchin Ryuuta": [
+      "1eedb8bfab7225"
+    ],
+    "Nakiri Ouyou": [
+      "08bc8afb49f5fd"
+    ],
+    "Ikuse Suha": [
+      "1b2489738b3147"
+    ],
+    "Himejima Suou": [
+      "15b08a98ecea55"
+    ],
+    "Himejima Toudei": [
+      "1286c605f83011"
+    ],
+    "Doumon Kazuhisa": [
+      "117ff48b4c4339"
+    ],
+    "Augusta": [
+      "0671169cb73be3"
+    ],
+    "Walburga": [
+      "14940cca682941"
+    ],
+    "Glinda": [
+      "03e9974e5b4961"
+    ],
+    "Satanael": [
+      "052053d61d7749"
+    ],
+    "David Sharon": [
+      "164bc0267ac6a5"
+    ],
+    "Inugami Gyoubu": [
+      "189c56316906cc"
+    ],
+    "Ura": [
+      "093be694e63b3e"
+    ],
+    "Kuubou": [
+      "0ffa4f52c83deb"
+    ],
+    "Ingvild Leviathan": [
+      "0075e7071d5df0"
+    ],
+    "Serafall Sitri": [
+      "0332dfe728bfe4"
+    ],
+    "Ajuka Beelzebub": [
+      "1d9c5516b5b2a2"
+    ],
+    "Falbium Asmodeus": [
+      "1518c76d3e42a5"
+    ],
+    "Runas Gremory": [
+      "05aff953fe2124"
+    ],
+    "Zeoticus Gremory": [
+      "01c9dee00749b1"
+    ],
+    "Venelana Gremory": [
+      "0b22652cadb6b3"
+    ],
+    "Millicas Gremory": [
+      "001501f34aaac7"
+    ],
+    "Ikus Gremory": [
+      "0b5d1f82e7ba37"
+    ],
+    "Kisis Gremory": [
+      "10090e837f2a5f"
+    ],
+    "Surtr đệ nhị": [
+      "1f5539425ef7d4"
+    ],
+    "Okita Soji": [
+      "1fab463bed3459"
+    ],
+    "MacGregor Mathers": [
+      "09d0e9422813f4"
+    ],
+    "Nhóm quyến thuộc tinh nhuệ của Sirzechs (Binh sĩ và Phương tiện)": [
+      "150d7ccea0ffe2"
+    ],
+    "Nhóm quản lý lãnh địa Gremory": [
+      "1807e3cfbaa1ea"
+    ],
+    "Diodora Astaroth": [
+      "09853047d4997d"
+    ],
+    "Latia Astarte": [
+      "07fa327bccae52"
+    ],
+    "Falak": [
+      "1c1afa336dc7f0"
+    ],
+    "Iluka": [
+      "12abd06af49127"
+    ],
+    "Zephyrdor Glasya-Labolas": [
+      "0a2670f98bfcf0"
+    ],
+    "Misla Bael": [
+      "15c9006b1c4028"
+    ],
+    "Regulus": [
+      "0c2ca1c913d52e"
+    ],
+    "Kuisha Abaddon": [
+      "16f9bcdd6b35e3"
+    ],
+    "Gandoma Balam": [
+      "12ad5ce854029d"
+    ],
+    "Toujou Sae": [
+      "1cd86813c051b3"
+    ]
+  }
+}
