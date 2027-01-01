@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE core-chu-than.js 2.6.2
+// DXD-VN-REMOTE core-chu-than.js 2.7.0
 // DxD Cốt Lõi · Chư Thần Vây Xem
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";

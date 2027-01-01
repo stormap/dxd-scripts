@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE workshop.js 2.6.2
+// DXD-VN-REMOTE workshop.js 2.7.0
 (() => {
 'use strict';
 // shared/douluo.js
@@ -139,7 +139,7 @@ const isEntryScript = name => ENTRY_SCRIPTS.includes(cleanProtectedName(name));
 const avatarKey = (HọTên, BiếnThể) => `${String(HọTên ?? '').trim()}|${String(BiếnThể ?? '').trim()}`;
 
 const SAVE_FORMAT = 'Lưu trữ mở đầu DxD';
-const SAVE_DRAFT_MAX = 65536;
+const SAVE_DRAFT_MAX = 1048576;
 function checkDraft(d) {
   if (!d || typeof d !== 'object' || Array.isArray(d)) return 'Trong bản lưu không có nội dung tạo hồ sơ';
   let text;
@@ -2367,7 +2367,7 @@ return { SOUL_KEY, SOUL_KEY_CN, SOUL_BACKUP, readSoulRows, writeSoulRows, soulCl
 
 // entry/src/saves.js
 const m_entry_src_saves = (() => {
-const DL_SAVE = Object.freeze({ KEY: 'Lưu trữ Khai Cuộc DxD', BACKUP: 'dxd-saves-backup:v1', LIMIT: 30, AUTO: 'Lần mở đầu trước', FORMAT: 'Lưu trữ mở đầu High School DxD', NAME_MAX: 64, DRAFT_MAX: 65536 });
+const DL_SAVE = Object.freeze({ KEY: 'Lưu trữ Khai Cuộc DxD', BACKUP: 'dxd-saves-backup:v1', LIMIT: 30, AUTO: 'Lần mở đầu trước', FORMAT: 'Lưu trữ mở đầu High School DxD', NAME_MAX: 64, DRAFT_MAX: 1048576 });
 
 function createSaveStore(io) {
   const K = DL_SAVE;

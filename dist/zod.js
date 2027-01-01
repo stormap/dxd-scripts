@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE zod.js 2.6.2
+// DXD-VN-REMOTE zod.js 2.7.0
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
 
 /* Biến số DxD · Quy tắc dùng chung (hàm thuần túy, không chạm vào z, không chạm vào máy chủ)
@@ -4048,7 +4048,8 @@ function buildSchema(z) {
   // ── Cấu trúc nhỏ ──
   const Skill = O({ "Tên gọi": S(), "Loại hình": SA(/[、，,/]/u), "Hiệu quả": S(), "Tiêu hao": S() });
   const Ring = O({
-    "Niên hạn": NN(0, 1e8, true), "Nguồn gốc": S('Săn giết'), "Sinh vật thần thoại nguồn gốc": SN(), "Cổ Long Vương": B(), "Màu đặc biệt": SN(), "Thần cấp": B(),
+    "Tên thiên phú": S(), "Độ thuần thục": S('Sơ thành'), "Chi tiết nguồn gốc": SN(),
+    "Niên hạn": NN(0, 1e8, true), "Nguồn gốc": S('Tự luyện tập'), "Sinh vật thần thoại nguồn gốc": SN(), "Cổ Long Vương": B(), "Màu đặc biệt": SN(), "Thần cấp": B(),
     "Màu sắc": DV(), "Vân vàng": DV(),
     "Khế ước linh": ON({ "Tên gọi": S() }, (v) => ({ "Tên gọi": String(v) })),
     "Thức kỹ": A(Skill, { single: (v) => 'Tên gọi' in v || 'Hiệu quả' in v }),
@@ -4070,7 +4071,7 @@ function buildSchema(z) {
     "Cấm Thủ Hóa": E(['Chưa sở hữu', 'Có thể dùng', 'Đang triển khai'], 'Chưa sở hữu', ALIAS['Chân thân']),
     "Đang sử dụng": B(),
     "Tiến hóa": ON({ "Từ": S() }, (v) => ({ "Từ": String(v) })),
-    "Ấn thức tỉnh": A(Ring, { single: (v) => 'Niên hạn' in v && 'Thức kỹ' in v }),
+    "Ấn thức tỉnh": A(Ring, { single: (v) => ('Niên hạn' in v || 'Tên thiên phú' in v || 'Độ thuần thục' in v) }),
     "Khế ước linh": R(O({
       "Niên hạn": NN(0, 1e8, true),
       "Chủng tộc": S(),
@@ -4513,7 +4514,7 @@ function buildSchema(z) {
   // Nhân vật chính có thêm Lai lịch (đặt sau Thân phận nguyên tác) và Tiến độ tu vi % (đặt sau Cấp bậc Ma lực); NPC không có hai trường này
   const heroShape = Object.fromEntries(Object.entries(base).flatMap(([k, v]) => {
     if (k === 'Thân phận nguyên tác') return [[k, v], ['Lai lịch', E(['Thổ dân', 'Người xuyên không'], 'Thổ dân', ALIAS['Lai lịch'])]];
-    if (k === 'Ngoại hình') return [[k, v], ['Tính cách', CutOpt(200)], ['Gia thế', CutOpt(260)], ['Quan hệ ban đầu', CutOpt(360)]];
+    if (k === 'Ngoại hình') return [[k, v], ['Tính cách', CutOpt()], ['Gia thế', CutOpt()], ['Quan hệ ban đầu', CutOpt()]];
     if (k === 'Cấp bậc Ma lực') return [[k, v], ['Tiến độ tu vi', NN(0, 10000, true)]];
     return [[k, v]];
   }));

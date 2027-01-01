@@ -1,6 +1,6 @@
 # stormap/dxd-scripts
 
-Kho script & Worldbook phân phối qua CDN cho thẻ nhân vật **【Mira】Vũ Trụ High School DxD - V2.5** (chuyển đổi & Việt hóa toàn diện dựa trên kiến trúc Mira Engine v2.6.2).
+Kho script & Worldbook phân phối qua CDN cho thẻ nhân vật **【Mira】Vũ Trụ High School DxD - V2.5** (chuyển đổi & Việt hóa toàn diện dựa trên kiến trúc Mira Engine v2.7.0).
 
 ## Nội dung bản Mod High School DxD
 - **4 Phần Cốt Truyện**: `Tiền Truyện` (Cẩu Thần Sa Ngã / Slash Dog), `DxD Đầu` (Tập 1–12.5), `DxD Sau` (Tập 13–25 & Ngoại truyện DX), `Shin DxD` (Azazel Cup & EX Tương Lai).

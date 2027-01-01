@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-tham-lam.js 2.6.2
+// DXD-VN-REMOTE gf-tham-lam.js 2.7.0
 // DxD Bàn Tay Vàng · Thâm Lam Cộng Điểm
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
