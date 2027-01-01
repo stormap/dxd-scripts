@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE song-giap.js 2.6.1
+// DXD-VN-REMOTE song-giap.js 2.6.2
 (()=>{'use strict';
 /* Embedded font licenses
 Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron), with Reserved Font Name: "Orbitron"
@@ -738,7 +738,7 @@ function tracedPlate(sv,_index,label){
   return svg;
 }
 
-const RULES = `[Cấm Thủ Long Giáp Khu] Dùng cho thời kỳ DxD 3 (Bá Vương Thế Giới). Khải Giáp Cấm Thủ từ 1–4 chữ; Thần Trang Cơ Giáp gồm 5 cấp: 白级 (Cơ bản), 黄级 (Chế thức), 紫级 (Cao cấp), 黑级 (Siêu cấp), 红级 (Thần cấp). Chỉ số tăng phúc, năng lượng và điều kiện lái lấy theo tình tiết hiện tại. Trang bị có sẵn trên thẻ gốc vẫn cập nhật theo quy tắc MVU của thẻ gốc, tránh tạo trùng hồ sơ.
+const RULES = `[Cấm Thủ Long Giáp Khu] Dùng cho thời kỳ DxD 3 (Shin DxD). Khải Giáp Cấm Thủ từ 1–4 chữ; Thần Trang Cơ Giáp gồm 5 cấp: 白级 (Cơ bản), 黄级 (Chế thức), 紫级 (Cao cấp), 黑级 (Siêu cấp), 红级 (Thần cấp). Chỉ số tăng phúc, năng lượng và điều kiện lái lấy theo tình tiết hiện tại. Trang bị có sẵn trên thẻ gốc vẫn cập nhật theo quy tắc MVU của thẻ gốc, tránh tạo trùng hồ sơ.
 Chỉ khi chính văn thực sự thay đổi trang bị độc lập, mới gắn <SoulArmory>{"ops":[...]}</SoulArmory> ở cuối câu trả lời (JSON nghiêm ngặt, cả lô thành công hoặc hoàn tác cùng lúc). id phải ổn định, không trùng giữa các bảng. Không xuất khối mẫu trong lời giải thích hay hội thoại thường.
 Tạo Khải Giáp Cấm Thủ: {op:"create",table:"equipment",record:{id,name,category:"斗铠",slot,wordCount,setName,setSize:11,stats:{},setBonus:{},requirements}} (số ký tự setName khớp wordCount, setBonus đồng nhất trong bộ). Các giá trị slot hợp lệ: `+ARMOR_PARTS.join(', ')+`.
 Tạo Thần Trang Cơ Giáp hoàn chỉnh: table:"mechas", record gồm id,name,grade (白级/黄级/紫级/黑级/红级),energy,maxEnergy,stats:{},requirements,compatibility,features:[],dualArmorCompatible,dualArmorBonus:{}. Đổi năng lượng/trạng thái: {op:"update",table,id,changes:{...},reason}. Nhận hoặc mất: {op:"ownership",kind:"equipment"|"mecha",id,owned:true|false,reason}. Mặc/tháo bộ phận: {op:"equip",id,remove:false|true,reason}. Lái Thần Trang Cơ Giáp: {op:"deployMecha",id,requirementsMet:true,reason} (rời khoang dùng id:null). Trước khi lưu trữ phải tháo và hủy sở hữu. Không tự ý cấp trang bị chỉ vì người chơi mở xem minh họa.`;

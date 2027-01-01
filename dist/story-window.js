@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE story-window.js 2.6.1
+// DXD-VN-REMOTE story-window.js 2.6.2
 ;(function(){try{var D=(window.parent&&window.parent!==window&&window.parent.document)||document;if(!D.getElementById('dl-font-opensans')){var l=D.createElement('link');l.id='dl-font-opensans';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap&subset=vietnamese';D.head.append(l);}}catch(e){}})();
 /* Biến số DxD · Quy tắc dùng chung (hàm thuần túy, không đụng z, không đụng máy chủ)
  * Khi build giữ nguyên ghép vào script ZOD; khi test dùng vm tải vào.
@@ -1695,7 +1695,7 @@ const DAMAGE_MODE = Object.freeze({ "Lịch sử thực tế": 'Chân thực', "
  * Định dạng chỉ mục giống ZOD: { "Phần": [{ Tên, Tiền sử thiên, "Tiền sử": [[Tên màn, Khởi, Kết, Sự]], "Chính truyện": [[Tên màn, Khởi, Kết, Sự]] }] }
  */
 
-const PART_TITLE = Object.freeze({ "Tiền Truyện": 'High School DxD', "DxD Đầu": 'Xích Long Thức Tỉnh', "DxD Sau": 'Hoàng Hôn Khải Huyền 666', "Shin DxD": 'Bá Vương Thế Giới' });
+const PART_TITLE = Object.freeze({ "Tiền Truyện": 'Slash Dog', "DxD Đầu": 'Xích Long', "DxD Sau": 'Khải Huyền', "Shin DxD": 'Shin DxD' });
 const PART_CN = Object.freeze({ "Tiền Truyện": 'Tiền Truyện', "DxD Đầu": 'DxD Đầu', "DxD Sau": 'DxD Sau', "Shin DxD": 'Shin DxD' });
 const INDEX_ENTRY = Object.freeze({ "Tiền Truyện": 'Tiền Truyện Chương hồi cốt truyện', "DxD Đầu": 'DxD Đầu Chương hồi cốt truyện', "DxD Sau": 'DxD Sau Chương hồi cốt truyện', "Shin DxD": 'Shin DxD Chương hồi cốt truyện' });
 const WINDOW_MAX = 4;

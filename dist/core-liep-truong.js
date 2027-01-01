@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE core-liep-truong.js 2.6.1
+// DXD-VN-REMOTE core-liep-truong.js 2.6.2
 // DxD Cốt Lõi · Chư Thiên Liệp Trường
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";

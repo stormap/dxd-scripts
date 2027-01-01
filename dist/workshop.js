@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE workshop.js 2.6.1
+// DXD-VN-REMOTE workshop.js 2.6.2
 (() => {
 'use strict';
 // shared/douluo.js
@@ -153,7 +153,7 @@ function checkDraft(d) {
   return null;
 }
 
-const PART_TITLE = { "Tiền Truyện": 'High School DxD', "DxD Đầu": 'Xích Long Thức Tỉnh', "DxD Sau": 'Hoàng Hôn Khải Huyền 666', "Shin DxD": 'Bá Vương Thế Giới' };
+const PART_TITLE = { "Tiền Truyện": 'Slash Dog', "DxD Đầu": 'Xích Long', "DxD Sau": 'Khải Huyền', "Shin DxD": 'Shin DxD' };
 
 function saveSummary(d) {
   const s = d && typeof d === 'object' ? d : {};

@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE zod.js 2.6.1
+// DXD-VN-REMOTE zod.js 2.6.2
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
 
 /* Biến số DxD · Quy tắc dùng chung (hàm thuần túy, không chạm vào z, không chạm vào máy chủ)

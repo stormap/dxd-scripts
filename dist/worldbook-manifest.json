@@ -1,8 +1,8 @@
 {
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "【Mira】Vũ Trụ High School DxD - V2.5",
-  "bookHash": "1e4372037899",
-  "coreHash": "174f699eaa35",
+  "bookHash": "0f1613f09557",
+  "coreHash": "0187f673dd36",
   "coreNames": [
     "[initvar] Khởi tạo biến số",
     "[mvu_update] Quy tắc cập nhật biến số",
@@ -23,8 +23,8 @@
     {
       "file": "worldbook-1.json",
       "count": 96,
-      "bytes": 1401839,
-      "h53": "0ea49fbc09b200"
+      "bytes": 1401807,
+      "h53": "1cc20c8a6df67a"
     },
     {
       "file": "worldbook-2.json",
@@ -92,7 +92,7 @@
       "0fae07563d46c7"
     ],
     "[mvu_update] Quy tắc cập nhật biến số": [
-      "168858167eef9d"
+      "07aaec8e0084c7"
     ],
     "[mvu_update]Cốt lõi tự sự·Vạn Niên Hắc Mạc·Quy tắc cập nhật biến số": [
       "1af2fdedf9c0e6"
@@ -176,7 +176,7 @@
       "0a75514ecaeab9"
     ],
     "Cốt lõi tự sự·Thần Vực Ô Nhiễm·Thiết lập": [
-      "0301111bd7286f"
+      "1d42cfd7b13368"
     ],
     "Cốt lõi tự sự·Chư Thần Vây Xem·Thẩm tra": [
       "11d30db9a9a937"

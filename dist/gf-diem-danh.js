@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-diem-danh.js 2.6.1
+// DXD-VN-REMOTE gf-diem-danh.js 2.6.2
 // DxD Bàn Tay Vàng · Điểm Danh Check-in
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";

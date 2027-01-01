@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-long-than-dam.js 2.6.1
+// DXD-VN-REMOTE gf-long-than-dam.js 2.6.2
 const registerMvuSchema = typeof window.registerMvuSchema === 'function' ? window.registerMvuSchema.bind(window) : undefined;
 
 const W = (() => { try { return window.parent && window.parent !== window && window.parent.document ? window.parent : window; } catch { return window; } })();

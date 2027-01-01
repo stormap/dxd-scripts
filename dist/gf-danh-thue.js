@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-danh-thue.js 2.6.1
+// DXD-VN-REMOTE gf-danh-thue.js 2.6.2
 // DxD Bàn Tay Vàng · Chư Thiên Đánh Thuê
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
