@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE sect-bloodline.js 2.7.0
+// DXD-VN-REMOTE sect-bloodline.js 2.7.1
 // DxD Quyến Thuộc Huyết Mạch (Quyến Thuộc · Huyết Mạch · Thành Tựu · Truyền Thừa Đổi Đời)
 ;(function () {
 'use strict';

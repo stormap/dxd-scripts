@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE zod.js 2.7.0
+// DXD-VN-REMOTE zod.js 2.7.1
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
 
 /* Biến số DxD · Quy tắc dùng chung (hàm thuần túy, không chạm vào z, không chạm vào máy chủ)
@@ -4092,7 +4092,7 @@ function buildSchema(z) {
     }), { keys: ['Tên gọi', 'Tên', 'Họ tên', '名称', '名', '姓名'] }),
   });
   const Ability = O({ "Loại hình": SA(/[、，,/]/u), "Hiệu quả": S(), "Tiêu hao": S() });
-  const Bone = O({ "Tên gọi": S(), "Niên hạn": NN(0, 1e8, true), "Sinh vật thần thoại nguồn gốc": SN(), "Kỹ năng": A(O({ "Tên gọi": S(), "Hiệu quả": S() }), { single: (v) => 'Tên gọi' in v }) });
+  const Bone = O({ "Tên gọi": S(), "Quân cờ": SN(), "Số lượng": NN(1, 8, true), "Niên hạn": NN(0, 1e8, true), "Sinh vật thần thoại nguồn gốc": SN(), "Kỹ năng": A(O({ "Tên gọi": S(), "Hiệu quả": S() }), { single: (v) => 'Tên gọi' in v }) });
   const DOMAIN_ALIAS = { 'Nguôn gốc': 'Nguồn gốc', 'Nguồn': 'Nguồn gốc', 'Xuất xứ': 'Nguồn gốc', 'Cách nhận': 'Con đường nhận được', '来源': 'Nguồn gốc', '获得途径': 'Con đường nhận được', '层级': 'Tầng bậc', '效果': 'Hiệu quả', '环境加成': 'Gia thành môi trường', '进化': 'Tiến hóa', '状态': 'Trạng thái', '加成百分比': 'Phần trăm gia thành' };
   const Domain = pre((v) => (isObj(v) ? renameOver(v, DOMAIN_ALIAS) : v), O({
     "Nguồn gốc": S(), "Con đường nhận được": S(), "Tầng bậc": E(['Phổ thông', 'Thần cấp'], 'Phổ thông', ALIAS['Tầng bậc']), "Hiệu quả": S(), "Gia thành môi trường": SN(),

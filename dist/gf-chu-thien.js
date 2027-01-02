@@ -1,4 +1,4 @@
-// DXD-VN-REMOTE gf-chu-thien.js 2.7.0
+// DXD-VN-REMOTE gf-chu-thien.js 2.7.1
 // DxD Bàn Tay Vàng · Nhóm Chat Chư Thiên
 
 import { registerMvuSchema } from "https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/util/mvu_zod.js";
